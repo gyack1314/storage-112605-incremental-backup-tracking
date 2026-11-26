@@ -1,0 +1,12 @@
+[
+  "abort",
+  "adopt",
+  "inspect",
+  "point",
+  "restart",
+  "restore",
+  "seal",
+  "send",
+  "volume",
+  "write"
+]
