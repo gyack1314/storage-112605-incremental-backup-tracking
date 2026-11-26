@@ -1,0 +1,57 @@
+{
+  "basis_chain": [
+    {
+      "full": true,
+      "parent": null,
+      "point": "p0"
+    },
+    {
+      "full": false,
+      "parent": "p0",
+      "point": "p2"
+    }
+  ],
+  "points": {
+    "p0": {
+      "category": "recoverable",
+      "full": true,
+      "head": false,
+      "needs_full_baseline": false,
+      "parent": null,
+      "remote": {
+        "full": true,
+        "missing_blocks": [],
+        "parent": null,
+        "status": "recoverable"
+      }
+    },
+    "p1": {
+      "category": "recoverable",
+      "full": false,
+      "head": false,
+      "needs_full_baseline": false,
+      "parent": "p0",
+      "remote": {
+        "full": false,
+        "missing_blocks": [],
+        "parent": "p0",
+        "status": "recoverable"
+      }
+    },
+    "p2": {
+      "category": "recoverable",
+      "full": false,
+      "head": true,
+      "needs_full_baseline": false,
+      "parent": "p0",
+      "remote": {
+        "full": false,
+        "missing_blocks": [],
+        "parent": "p0",
+        "status": "recoverable"
+      }
+    }
+  },
+  "receiver": "east",
+  "reliable_head": "p2"
+}

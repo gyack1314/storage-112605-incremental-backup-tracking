@@ -1,0 +1,13 @@
+{
+  "logical_blocks": [
+    "boot",
+    "data1"
+  ],
+  "null_offsets": [],
+  "point": "inc",
+  "raw_file": "inc.bin",
+  "receiver": "vault",
+  "slot_bytes": 5,
+  "total_bytes": 10,
+  "volume_size": 2
+}

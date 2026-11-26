@@ -1,0 +1,16 @@
+{
+  "ack": {
+    "duplicated": false,
+    "off": 0,
+    "point": "p2",
+    "receiver": "east",
+    "stored": true,
+    "v": 3
+  },
+  "id": "p2",
+  "off": 0,
+  "ok": true,
+  "receiver": "east",
+  "text": null,
+  "v": 3
+}

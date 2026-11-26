@@ -1,0 +1,16 @@
+{
+  "missing_blocks": [
+    {
+      "null": false,
+      "off": 1,
+      "v": 2
+    }
+  ],
+  "parent": "root",
+  "point": "inc",
+  "reasons": [
+    "missing-blocks"
+  ],
+  "receiver": "vault",
+  "recoverable": false
+}

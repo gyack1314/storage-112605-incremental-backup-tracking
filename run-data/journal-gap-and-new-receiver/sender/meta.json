@@ -1,0 +1,168 @@
+{
+  "adoptions": {
+    "new": {
+      "whole": "recoverable"
+    },
+    "old": {
+      "p0": "recoverable"
+    }
+  },
+  "points": {
+    "inc": {
+      "aborted": false,
+      "cut_v": 3,
+      "entries": [
+        {
+          "null": false,
+          "off": 0,
+          "text": "hidden",
+          "v": 1
+        },
+        {
+          "null": false,
+          "off": 1,
+          "text": "b",
+          "v": 3
+        }
+      ],
+      "full": false,
+      "id": "inc",
+      "ledgers": {
+        "new": [
+          {
+            "off": 1,
+            "v": 3
+          }
+        ]
+      },
+      "needs_full_baseline": true,
+      "parent": "p0",
+      "size": 2,
+      "volume": "v"
+    },
+    "inc-at-old": {
+      "aborted": false,
+      "cut_v": 3,
+      "entries": [
+        {
+          "null": false,
+          "off": 0,
+          "text": "hidden",
+          "v": 1
+        },
+        {
+          "null": false,
+          "off": 1,
+          "text": "b",
+          "v": 3
+        }
+      ],
+      "full": false,
+      "id": "inc-at-old",
+      "needs_full_baseline": true,
+      "parent": "p0",
+      "size": 2,
+      "volume": "v"
+    },
+    "p0": {
+      "aborted": false,
+      "cut_v": 0,
+      "entries": [
+        {
+          "null": true,
+          "off": 0,
+          "text": null,
+          "v": 0
+        },
+        {
+          "null": true,
+          "off": 1,
+          "text": null,
+          "v": 0
+        }
+      ],
+      "full": true,
+      "id": "p0",
+      "ledgers": {
+        "old": [
+          {
+            "off": 0,
+            "v": 0
+          },
+          {
+            "off": 1,
+            "v": 0
+          }
+        ]
+      },
+      "needs_full_baseline": false,
+      "parent": null,
+      "size": 2,
+      "volume": "v"
+    },
+    "whole": {
+      "aborted": false,
+      "cut_v": 3,
+      "entries": [
+        {
+          "null": false,
+          "off": 0,
+          "text": "hidden",
+          "v": 1
+        },
+        {
+          "null": false,
+          "off": 1,
+          "text": "b",
+          "v": 3
+        }
+      ],
+      "full": true,
+      "id": "whole",
+      "ledgers": {
+        "new": [
+          {
+            "off": 0,
+            "v": 1
+          },
+          {
+            "off": 1,
+            "v": 3
+          }
+        ]
+      },
+      "needs_full_baseline": false,
+      "parent": null,
+      "size": 2,
+      "volume": "v"
+    }
+  },
+  "volumes": {
+    "v": {
+      "blocks": {
+        "0": {
+          "text": "hidden",
+          "v": 1
+        },
+        "1": {
+          "text": "b",
+          "v": 3
+        }
+      },
+      "journal": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "name": "v",
+      "next_v": 4,
+      "size": 2,
+      "track": 2
+    }
+  }
+}

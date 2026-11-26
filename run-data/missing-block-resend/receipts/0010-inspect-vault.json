@@ -1,0 +1,44 @@
+{
+  "basis_chain": [
+    {
+      "full": true,
+      "parent": null,
+      "point": "root"
+    },
+    {
+      "full": false,
+      "parent": "root",
+      "point": "inc"
+    }
+  ],
+  "points": {
+    "inc": {
+      "category": "recoverable",
+      "full": false,
+      "head": true,
+      "needs_full_baseline": false,
+      "parent": "root",
+      "remote": {
+        "full": false,
+        "missing_blocks": [],
+        "parent": "root",
+        "status": "recoverable"
+      }
+    },
+    "root": {
+      "category": "recoverable",
+      "full": true,
+      "head": false,
+      "needs_full_baseline": false,
+      "parent": null,
+      "remote": {
+        "full": true,
+        "missing_blocks": [],
+        "parent": null,
+        "status": "recoverable"
+      }
+    }
+  },
+  "receiver": "vault",
+  "reliable_head": "inc"
+}

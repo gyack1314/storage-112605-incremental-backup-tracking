@@ -1,0 +1,17 @@
+{"at":0,"kind":"volume","record":{"name":"disk","size":2,"track":4}}
+{"at":1,"kind":"write","record":{"volume":"disk","off":0,"text":"boot"}}
+{"at":2,"kind":"point","record":{"id":"root","volume":"disk","parent":null}}
+{"at":3,"kind":"send","record":{"id":"root","off":0,"text":"boot","v":1,"receiver":"vault"}}
+{"at":3,"kind":"send","record":{"id":"root","off":1,"text":null,"v":0,"receiver":"vault"}}
+{"at":4,"kind":"seal","record":{"id":"root","receiver":"vault"}}
+{"at":5,"kind":"adopt","record":{"id":"root","receiver":"vault"}}
+{"at":6,"kind":"write","record":{"volume":"disk","off":1,"text":"data1"}}
+{"at":7,"kind":"point","record":{"id":"inc","volume":"disk","parent":"root"}}
+{"at":8,"kind":"seal","record":{"id":"inc","receiver":"vault"}}
+{"at":9,"kind":"inspect","record":{"receiver":"vault"}}
+{"at":10,"kind":"write","record":{"volume":"disk","off":1,"text":"data2"}}
+{"at":11,"kind":"send","record":{"id":"inc","off":1,"text":"data1","v":2,"receiver":"vault"}}
+{"at":12,"kind":"seal","record":{"id":"inc","receiver":"vault"}}
+{"at":13,"kind":"adopt","record":{"id":"inc","receiver":"vault"}}
+{"at":14,"kind":"restore","record":{"id":"inc","receiver":"vault"}}
+{"at":15,"kind":"inspect","record":{"receiver":"vault"}}

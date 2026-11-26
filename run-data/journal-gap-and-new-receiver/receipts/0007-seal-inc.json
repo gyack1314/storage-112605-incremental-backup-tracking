@@ -1,0 +1,18 @@
+{
+  "missing_blocks": [
+    {
+      "null": false,
+      "off": 0,
+      "v": 1
+    }
+  ],
+  "parent": "p0",
+  "point": "inc",
+  "reasons": [
+    "tracking-gap",
+    "missing-blocks",
+    "parent-not-recoverable"
+  ],
+  "receiver": "new",
+  "recoverable": false
+}

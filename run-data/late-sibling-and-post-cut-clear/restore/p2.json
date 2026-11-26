@@ -1,0 +1,16 @@
+{
+  "logical_blocks": [
+    null,
+    null
+  ],
+  "null_offsets": [
+    0,
+    1
+  ],
+  "point": "p2",
+  "raw_file": "p2.bin",
+  "receiver": "east",
+  "slot_bytes": 1,
+  "total_bytes": 2,
+  "volume_size": 2
+}

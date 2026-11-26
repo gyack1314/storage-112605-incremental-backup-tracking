@@ -1,0 +1,106 @@
+{
+  "blocks": {
+    "0000000000:0000000001": {
+      "null": false,
+      "off": 0,
+      "text": "base",
+      "v": 1
+    },
+    "0000000000:0000000002": {
+      "null": false,
+      "off": 0,
+      "text": "x",
+      "v": 2
+    },
+    "0000000000:0000000003": {
+      "null": true,
+      "off": 0,
+      "text": null,
+      "v": 3
+    },
+    "0000000001:0000000000": {
+      "null": true,
+      "off": 1,
+      "text": null,
+      "v": 0
+    }
+  },
+  "name": "east",
+  "points": {
+    "p0": {
+      "full": true,
+      "id": "p0",
+      "parent": null,
+      "proof": {
+        "entries": [
+          {
+            "null": false,
+            "off": 0,
+            "text": "base",
+            "v": 1
+          },
+          {
+            "null": true,
+            "off": 1,
+            "text": null,
+            "v": 0
+          }
+        ],
+        "full": true,
+        "id": "p0",
+        "needs_full_baseline": false,
+        "parent": null,
+        "size": 2,
+        "volume": "v"
+      },
+      "size": 2,
+      "status": "recoverable"
+    },
+    "p1": {
+      "full": false,
+      "id": "p1",
+      "parent": "p0",
+      "proof": {
+        "entries": [
+          {
+            "null": false,
+            "off": 0,
+            "text": "x",
+            "v": 2
+          }
+        ],
+        "full": false,
+        "id": "p1",
+        "needs_full_baseline": false,
+        "parent": "p0",
+        "size": 2,
+        "volume": "v"
+      },
+      "size": 2,
+      "status": "recoverable"
+    },
+    "p2": {
+      "full": false,
+      "id": "p2",
+      "parent": "p0",
+      "proof": {
+        "entries": [
+          {
+            "null": true,
+            "off": 0,
+            "text": null,
+            "v": 3
+          }
+        ],
+        "full": false,
+        "id": "p2",
+        "needs_full_baseline": false,
+        "parent": "p0",
+        "size": 2,
+        "volume": "v"
+      },
+      "size": 2,
+      "status": "recoverable"
+    }
+  }
+}

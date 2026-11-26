@@ -1,0 +1,77 @@
+{
+  "blocks": {
+    "0000000000:0000000000": {
+      "null": true,
+      "off": 0,
+      "text": null,
+      "v": 0
+    },
+    "0000000001:0000000000": {
+      "null": true,
+      "off": 1,
+      "text": null,
+      "v": 0
+    }
+  },
+  "name": "old",
+  "points": {
+    "inc-at-old": {
+      "full": false,
+      "id": "inc-at-old",
+      "parent": "p0",
+      "proof": {
+        "entries": [
+          {
+            "null": false,
+            "off": 0,
+            "text": "hidden",
+            "v": 1
+          },
+          {
+            "null": false,
+            "off": 1,
+            "text": "b",
+            "v": 3
+          }
+        ],
+        "full": false,
+        "id": "inc-at-old",
+        "needs_full_baseline": true,
+        "parent": "p0",
+        "size": 2,
+        "volume": "v"
+      },
+      "size": 2,
+      "status": "incomplete"
+    },
+    "p0": {
+      "full": true,
+      "id": "p0",
+      "parent": null,
+      "proof": {
+        "entries": [
+          {
+            "null": true,
+            "off": 0,
+            "text": null,
+            "v": 0
+          },
+          {
+            "null": true,
+            "off": 1,
+            "text": null,
+            "v": 0
+          }
+        ],
+        "full": true,
+        "id": "p0",
+        "needs_full_baseline": false,
+        "parent": null,
+        "size": 2,
+        "volume": "v"
+      },
+      "size": 2,
+      "status": "recoverable"
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "adoptions": {
+    "east": {
+      "p0": "recoverable",
+      "p1": "recoverable",
+      "p2": "recoverable"
+    }
+  },
+  "points": {
+    "p0": {
+      "aborted": false,
+      "cut_v": 1,
+      "entries": [
+        {
+          "null": false,
+          "off": 0,
+          "text": "base",
+          "v": 1
+        },
+        {
+          "null": true,
+          "off": 1,
+          "text": null,
+          "v": 0
+        }
+      ],
+      "full": true,
+      "id": "p0",
+      "ledgers": {
+        "east": [
+          {
+            "off": 0,
+            "v": 1
+          },
+          {
+            "off": 1,
+            "v": 0
+          }
+        ]
+      },
+      "needs_full_baseline": false,
+      "parent": null,
+      "size": 2,
+      "volume": "v"
+    },
+    "p1": {
+      "aborted": false,
+      "cut_v": 2,
+      "entries": [
+        {
+          "null": false,
+          "off": 0,
+          "text": "x",
+          "v": 2
+        }
+      ],
+      "full": false,
+      "id": "p1",
+      "ledgers": {
+        "east": [
+          {
+            "off": 0,
+            "v": 2
+          }
+        ]
+      },
+      "needs_full_baseline": false,
+      "parent": "p0",
+      "size": 2,
+      "volume": "v"
+    },
+    "p2": {
+      "aborted": false,
+      "cut_v": 3,
+      "entries": [
+        {
+          "null": true,
+          "off": 0,
+          "text": null,
+          "v": 3
+        }
+      ],
+      "full": false,
+      "id": "p2",
+      "ledgers": {
+        "east": [
+          {
+            "off": 0,
+            "v": 3
+          }
+        ]
+      },
+      "needs_full_baseline": false,
+      "parent": "p0",
+      "size": 2,
+      "volume": "v"
+    }
+  },
+  "volumes": {
+    "v": {
+      "blocks": {
+        "0": {
+          "text": null,
+          "v": 3
+        },
+        "1": {
+          "text": "later",
+          "v": 4
+        }
+      },
+      "journal": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "name": "v",
+      "next_v": 5,
+      "size": 2,
+      "track": 5
+    }
+  }
+}

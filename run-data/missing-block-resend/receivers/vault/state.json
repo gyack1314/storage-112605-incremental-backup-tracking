@@ -1,0 +1,77 @@
+{
+  "blocks": {
+    "0000000000:0000000001": {
+      "null": false,
+      "off": 0,
+      "text": "boot",
+      "v": 1
+    },
+    "0000000001:0000000000": {
+      "null": true,
+      "off": 1,
+      "text": null,
+      "v": 0
+    },
+    "0000000001:0000000002": {
+      "null": false,
+      "off": 1,
+      "text": "data1",
+      "v": 2
+    }
+  },
+  "name": "vault",
+  "points": {
+    "inc": {
+      "full": false,
+      "id": "inc",
+      "parent": "root",
+      "proof": {
+        "entries": [
+          {
+            "null": false,
+            "off": 1,
+            "text": "data1",
+            "v": 2
+          }
+        ],
+        "full": false,
+        "id": "inc",
+        "needs_full_baseline": false,
+        "parent": "root",
+        "size": 2,
+        "volume": "disk"
+      },
+      "size": 2,
+      "status": "recoverable"
+    },
+    "root": {
+      "full": true,
+      "id": "root",
+      "parent": null,
+      "proof": {
+        "entries": [
+          {
+            "null": false,
+            "off": 0,
+            "text": "boot",
+            "v": 1
+          },
+          {
+            "null": true,
+            "off": 1,
+            "text": null,
+            "v": 0
+          }
+        ],
+        "full": true,
+        "id": "root",
+        "needs_full_baseline": false,
+        "parent": null,
+        "size": 2,
+        "volume": "disk"
+      },
+      "size": 2,
+      "status": "recoverable"
+    }
+  }
+}

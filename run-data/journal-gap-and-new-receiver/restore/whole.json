@@ -1,0 +1,13 @@
+{
+  "logical_blocks": [
+    "hidden",
+    "b"
+  ],
+  "null_offsets": [],
+  "point": "whole",
+  "raw_file": "whole.bin",
+  "receiver": "new",
+  "slot_bytes": 6,
+  "total_bytes": 12,
+  "volume_size": 2
+}

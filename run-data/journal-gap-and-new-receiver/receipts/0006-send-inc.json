@@ -1,0 +1,16 @@
+{
+  "ack": {
+    "duplicated": false,
+    "off": 1,
+    "point": "inc",
+    "receiver": "new",
+    "stored": true,
+    "v": 3
+  },
+  "id": "inc",
+  "off": 1,
+  "ok": true,
+  "receiver": "new",
+  "text": "b",
+  "v": 3
+}

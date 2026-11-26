@@ -1,0 +1,8 @@
+{
+  "accepted": true,
+  "advanced": false,
+  "head": "p2",
+  "point": "p1",
+  "reason": "sibling-fork-keeps-prefix",
+  "receiver": "east"
+}

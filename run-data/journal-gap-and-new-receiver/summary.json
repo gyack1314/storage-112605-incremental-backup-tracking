@@ -1,0 +1,9 @@
+{
+  "denied": 0,
+  "heads": {
+    "new": "whole",
+    "old": "p0"
+  },
+  "ok": 20,
+  "total": 20
+}
